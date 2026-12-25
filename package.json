@@ -1,0 +1,7 @@
+{
+  "name": "xy-auth",
+  "private": true,
+  "dependencies": {
+    "@netlify/blobs": "latest"
+  }
+}
