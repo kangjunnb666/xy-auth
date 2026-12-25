@@ -1,0 +1,28 @@
+functionsDirectory = "/tmp/xy-auth/netlify/functions"
+functionsDirectoryOrigin = "config-v1"
+plugins = []
+headers = []
+redirects = []
+
+[build]
+publish = "/tmp/xy-auth/public"
+publishOrigin = "config"
+functions = "/tmp/xy-auth/netlify/functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[functions]
+
+[functions."*"]

@@ -15,7 +15,7 @@ export const config = { path: "/api" };
 export default async (req) => {
   const url = new URL(req.url);
   const q = url.searchParams;
-  const store = getStore("xykeys");
+  const store = getStore({ name: "xykeys", consistency: "strong" });
 
   if (q.get("admin") === ADMIN) {
     if (q.get("list")) {
